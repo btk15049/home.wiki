@@ -70,3 +70,10 @@ $ oj dl 問題のURL
 ```
 oj test
 ```
+
+## Visual Studio Code for Mac
+#### インストール
+とりあえずやります（流石に説明いらないよね）
+
+#### 拡張機能
+* Jumpy(https://confrage.jp/vscode%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/)
