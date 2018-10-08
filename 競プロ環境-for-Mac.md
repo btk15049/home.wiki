@@ -76,4 +76,47 @@ oj test
 とりあえずやります（流石に説明いらないよね）
 
 #### 拡張機能
-* Jumpy(https://confrage.jp/vscode%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/)
+* Jumpy  
+  https://confrage.jp/vscode%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/
+* Runner  
+  さっきのonline judge toolsをVSCode上から実行するために使うよ
+* C/C++  
+  基本的にこれがあれば、補完とエラーチェックは十分
+* CodeLLDB  
+  VSCode上でのデバッグをしやすくするための拡張  
+
+これらは普通に拡張機能のところでインストールできます
+
+## 拡張機能を使うための設定
+#### キーバインドの設定
+1. Command + k,sで設定画面を開く
+1. keybindings.jsonが開くので、以下をコピペ
+
+```
+[
+   { 
+    "key": "shift+enter", 
+    "command": "extension.jumpy-word",
+     "when": "editorTextFocus" 
+  },
+   { 
+    "key": "ctrl+[",
+     "command": "extension.jumpy-exit", 
+    "when": "editorTextFocus && jumpy.isJumpyMode"
+   },
+   { 
+    "key": "escape",
+     "command": "extension.jumpy-exit", 
+    "when": "editorTextFocus && jumpy.isJumpyMode" 
+  },
+   {
+     "key": "cmd+shift+,",
+     "command": "extension.runner.start", 
+    "when":"editorTextFocus"
+   },
+   {
+     "key": "cmd+shift+.", 
+    "command": "extension.runner.stop",
+   }, 
+]
+```
