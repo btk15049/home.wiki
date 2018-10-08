@@ -120,3 +120,18 @@ oj test
    }, 
 ]
 ```
+
+#### VSCode上でonline-judge-toolsを実行するための準備
+##### settings.json
+Code->Preferences->Settings
+上部の・・・をクリックして、settings.jsonを開く   
+何も考えずに以下をコピペ  
+
+```
+{ 
+    "C_Cpp.default.cppStandard": "c++14”, 
+    "runner.languageMap": { 
+        "cpp":"~/sh/cpp.sh" 
+    }, 
+} 
+```
