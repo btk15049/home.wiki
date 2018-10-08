@@ -138,4 +138,10 @@ Code->Preferences->Settings
 
 ##### cpp.sh
 `~/sh`/下に'cpp.sh'として以下を保存  
-https://github.com/btk15049/home/blob/master/pro/sh/cpp.sh
+https://github.com/btk15049/home/blob/master/pro/sh/cpp.sh  
+その後、以下のようにして権限を付与  
+
+```
+$ chmod +x ~/sh/cpp.sh
+```
+
