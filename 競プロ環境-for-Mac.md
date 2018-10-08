@@ -125,7 +125,7 @@ oj test
 ##### settings.json
 Code->Preferences->Settings
 上部の・・・をクリックして、settings.jsonを開く   
-何も考えずに以下をコピペ  
+何も考えずに以下をコピペ(ここでは、`~/sh/cpp.sh`にスクリプトを入れることを想定してるので、)  
 
 ```
 { 
@@ -135,3 +135,7 @@ Code->Preferences->Settings
     }, 
 } 
 ```
+
+##### cpp.sh
+`~/sh`/下に'cpp.sh'として以下を保存  
+https://github.com/btk15049/home/blob/master/pro/sh/cpp.sh
