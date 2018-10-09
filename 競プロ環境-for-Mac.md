@@ -159,8 +159,8 @@ $ chmod +x ~/sh/cpp.sh
 
 #### 標準入力を用いてデバッグ実行をしたい場合
 手動をしたい場合やデバッグをしたいとき  
-
-1. `Command+Shift+b`,`return`(g++を選択),`return`（continue with scanning the task outputを選択）でコンパイル  
+1. `debug.cpp`のinclude部分にコンパイル実行したいcppファイルのパスを書く
+2. `Command+Shift+b`,`return`(g++を選択),`return`（continue with scanning the task outputを選択）でコンパイル  
 下のような表示が出たらコンパイル成功です  
 
 ```
@@ -169,8 +169,8 @@ $ chmod +x ~/sh/cpp.sh
 Terminal will be reused by tasks, press any key to close it.
 ```
 
-2. デバッグ実行  
+3. デバッグ実行  
 画面左部の、上から4番目の虫アイコン（デバッグ）を選択  
 緑三角の再生ボタンを押すとデバッグ開始  
-標準入力と標準出力は、画面下部のTERMINALタブで実行可能（デバッグ開始時はDEBUG CONSOLEタブが開かれてるのでTERMINALタブの選択が必要)  
+標準入力と標準出力は、画面下部の`TERMINAL`タブで実行可能（デバッグ開始時は`DEBUG CONSOLE`タブが開かれてるのでTERMINALタブの選択が必要)  
 ブレークポイントを設定すると、その時点での各変数の中身が左側のペインで確認できるので、printfデバッグは基本的に不要です
