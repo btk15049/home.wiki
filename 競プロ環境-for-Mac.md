@@ -145,3 +145,25 @@ https://github.com/btk15049/home/blob/master/pro/sh/cpp.sh
 $ chmod +x ~/sh/cpp.sh
 ```
 
+# 実行方法
+## 実装
+してください
+## コンパイル及び実行
+#### テストケースをすべて実行したい場合
+提出前の最終確認向け
+※　cppファイルがすべて変更を保存済みでない場合、失敗することがあります  
+`Command+Shift+,`で`cpp.sh`が実行され、内部で以下が順に実行される
+1. サンプルケースのダウンロード
+1. コンパイル
+1. 全サンプルの実行及び判定
+
+#### 標準入力を用いてデバッグ実行をしたい場合
+手動をしたい場合やデバッグをしたい場合
+1. `Command+Shift+b`,'return'(g++を選択),'return'（continue with scanning the task outputを選択）でコンパイル  
+下のような表示が出たらコンパイル成功です
+
+```
+> Executing task: g++ -O0 -g -std=c++14 -Wall -Wextra debug.cpp <
+
+Terminal will be reused by tasks, press any key to close it.
+```
