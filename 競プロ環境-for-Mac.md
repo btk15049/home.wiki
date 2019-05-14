@@ -183,12 +183,20 @@ Runnerと似ている拡張機能
 2. Code->Preferences->Extensions->{}マーク (Open Settings (JSON))
 3. 以下のようにsettings.jsonに書き加える
 ```
-  "runner.languageMap": { "cpp": "~/home/pro/sh/cpp.sh" },
   "code-runner.clearPreviousOutput": true, // 実行前にターミナルクリア
   "code-runner.runInTerminal": true, // 出力をターミナルに（標準入力使用可
   "code-runner.saveFileBeforeRun": true, // 実行前セーブ  
   "code-runner.customCommand": "cd $dir && ~/sh/run_all.sh $fileName", //shell実行
     "code-runner.executorMap": {
       "cpp": "cd $dir && ~/sh/run_usual.sh $fileName" //shell実行
-     }
+    }
+```
+4. Code->Preferences->Keyboard Shortcuts
+5. 次のキーバインドを変更
+```
+"extension.runner.start" : "sft+cmd+;"
+"extension.runner.stop" : "sft+cmd+'"
+"code-runner.runCustomCommand"  : "sft+cmd+,"
+"code-runner.run"  : "sft+cmd+."
+
 ```
