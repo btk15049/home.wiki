@@ -174,3 +174,21 @@ Terminal will be reused by tasks, press any key to close it.
 緑三角の再生ボタンを押すとデバッグ開始  
 標準入力と標準出力は、画面下部の`TERMINAL`タブで実行可能（デバッグ開始時は`DEBUG CONSOLE`タブが開かれてるのでTERMINALタブの選択が必要)  
 ブレークポイントを設定すると、その時点での各変数の中身が左側のペインで確認できるので、printfデバッグは基本的に不要です
+
+#### Code Runner
+Runnerと似ている拡張機能  
+ここでも、cppファイルからショートカットキーでシェル呼び出すのでほぼ同じ動作を使います  
+決定的に異なるのは、出力（実行）にvscodeのterminalを使用でき,標準入力も扱えるようになる点（Runnerはoutput only)
+1. install
+2. Code->Preferences->Extensions->{}マーク (Open Settings (JSON))
+3. 以下のようにsettings.jsonに書き加える
+```
+  "runner.languageMap": { "cpp": "~/home/pro/sh/cpp.sh" },
+  "code-runner.clearPreviousOutput": true, // 実行前にターミナルクリア
+  "code-runner.runInTerminal": true, // 出力をターミナルに（標準入力使用可
+  "code-runner.saveFileBeforeRun": true, // 実行前セーブ  
+  "code-runner.customCommand": "cd $dir && ~/sh/run_all.sh $fileName", //shell実行
+    "code-runner.executorMap": {
+      "cpp": "cd $dir && ~/sh/run_usual.sh $fileName" //shell実行
+     }
+```
